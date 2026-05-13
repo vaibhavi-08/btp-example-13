@@ -1,0 +1,15 @@
+[tool.poetry]
+name = "currency-converter"
+version = "0.1.0"
+description = "A simple Python currency converter"
+authors = ["Dev <dev@example.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+
+[tool.poetry.dev-dependencies]
+flake8 = ">=6.0.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
